@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="Encoding">
+    <file url="file://$PROJECT_DIR$/hotel-management/hotel-backend/authentication/src/main/java" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/hotel-management/hotel-backend/management/src/main/java" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/hotel-management/hotel-backend/notifications/src/main/java" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/hotel-management/hotel-backend/order/src/main/java" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/hotel-management/hotel-backend/sessions/src/main/java" charset="UTF-8" />
+  </component>
+</project>
